@@ -1,0 +1,14 @@
+# jockrepo
+
+Questo è un semplice repository di esempio chiamato **jockrepo**.
+
+## Descrizione
+Progetto creato come base per iniziare un nuovo repository GitHub.
+
+## Struttura
+- `README.md`: descrizione del progetto
+- `.gitignore`: file per ignorare elementi non necessari
+- `LICENSE`: licenza open-source (MIT)
+
+## Autore
+Creato da jock
